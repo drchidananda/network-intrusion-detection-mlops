@@ -1,0 +1,11 @@
+# Render.com deploy config: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: intrusion-detection-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8000

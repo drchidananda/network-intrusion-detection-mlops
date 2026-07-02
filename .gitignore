@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs generated at runtime (served-request log)
+logs/
+*.log
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Node (only relevant if regenerating the docx report locally)
+node_modules/
+package-lock.json
+
+# Env files
+.env
+.env.*

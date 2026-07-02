@@ -1,0 +1,556 @@
+{
+  "reference_size": 5000,
+  "week1_natural": {
+    "dataset_drift_share": 0.4186046511627907,
+    "drifted_columns_count": 18.0,
+    "total_columns_checked": 43,
+    "per_column_drift": [
+      {
+        "column": "dst_host_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4347172378561126
+      },
+      {
+        "column": "serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4236496764618475
+      },
+      {
+        "column": "dst_host_srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.42099393179685135
+      },
+      {
+        "column": "srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.41945555605959667
+      },
+      {
+        "column": "dst_host_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3600349261486058
+      },
+      {
+        "column": "rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33956870095274133
+      },
+      {
+        "column": "srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33116156045215966
+      },
+      {
+        "column": "dst_host_srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.31249150819608706
+      },
+      {
+        "column": "dst_host_srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.26068370455056356
+      },
+      {
+        "column": "dst_host_same_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.2220872092506542
+      },
+      {
+        "column": "service",
+        "method": "Jensen-Shannon distance",
+        "score": 0.2215164180317879
+      },
+      {
+        "column": "attack_probability",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.20929412280420873
+      },
+      {
+        "column": "same_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.20576696725709095
+      },
+      {
+        "column": "flag",
+        "method": "Jensen-Shannon distance",
+        "score": 0.20118279461804775
+      },
+      {
+        "column": "diff_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.17810459637044143
+      },
+      {
+        "column": "count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.15883322959933743
+      },
+      {
+        "column": "dst_host_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.1223243718813962
+      },
+      {
+        "column": "dst_host_srv_diff_host_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.11748554736672313
+      },
+      {
+        "column": "srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.09430383537566124
+      },
+      {
+        "column": "hot",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.08899574441176744
+      },
+      {
+        "column": "prediction",
+        "method": "Jensen-Shannon distance",
+        "score": 0.08471096073663446
+      },
+      {
+        "column": "duration",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.0739486974167029
+      },
+      {
+        "column": "num_failed_logins",
+        "method": "Jensen-Shannon distance",
+        "score": 0.07384801856254328
+      },
+      {
+        "column": "dst_host_same_src_port_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.07082069372801289
+      },
+      {
+        "column": "dst_host_diff_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.06855673916462225
+      },
+      {
+        "column": "is_guest_login",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0638046841030283
+      },
+      {
+        "column": "num_file_creations",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.05632831878329282
+      },
+      {
+        "column": "logged_in",
+        "method": "Jensen-Shannon distance",
+        "score": 0.04985484389621621
+      },
+      {
+        "column": "src_bytes",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.046433075031833464
+      },
+      {
+        "column": "dst_bytes",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.04323271986731395
+      },
+      {
+        "column": "protocol_type",
+        "method": "Jensen-Shannon distance",
+        "score": 0.03173032168424658
+      },
+      {
+        "column": "srv_diff_host_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.02898831691842413
+      },
+      {
+        "column": "wrong_fragment",
+        "method": "Jensen-Shannon distance",
+        "score": 0.02789651608789715
+      },
+      {
+        "column": "num_compromised",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.02009347514212259
+      },
+      {
+        "column": "num_root",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.019008243111142433
+      },
+      {
+        "column": "num_access_files",
+        "method": "Jensen-Shannon distance",
+        "score": 0.01620951590944049
+      },
+      {
+        "column": "urgent",
+        "method": "Jensen-Shannon distance",
+        "score": 0.014421829553586826
+      },
+      {
+        "column": "su_attempted",
+        "method": "Jensen-Shannon distance",
+        "score": 0.013821515782262912
+      },
+      {
+        "column": "num_shells",
+        "method": "Jensen-Shannon distance",
+        "score": 0.011029258131608525
+      },
+      {
+        "column": "root_shell",
+        "method": "Jensen-Shannon distance",
+        "score": 0.009112864068598438
+      },
+      {
+        "column": "is_host_login",
+        "method": "Jensen-Shannon distance",
+        "score": 0.008325846416794683
+      },
+      {
+        "column": "land",
+        "method": "Jensen-Shannon distance",
+        "score": 0.007234972175463707
+      },
+      {
+        "column": "num_outbound_cmds",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0
+      }
+    ],
+    "top_drifted_columns": [
+      {
+        "column": "dst_host_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4347172378561126
+      },
+      {
+        "column": "serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4236496764618475
+      },
+      {
+        "column": "dst_host_srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.42099393179685135
+      },
+      {
+        "column": "srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.41945555605959667
+      },
+      {
+        "column": "dst_host_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3600349261486058
+      },
+      {
+        "column": "rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33956870095274133
+      },
+      {
+        "column": "srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33116156045215966
+      },
+      {
+        "column": "dst_host_srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.31249150819608706
+      },
+      {
+        "column": "dst_host_srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.26068370455056356
+      },
+      {
+        "column": "dst_host_same_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.2220872092506542
+      }
+    ],
+    "current_size": 5000,
+    "predicted_attack_rate": 0.3538
+  },
+  "week2_injected": {
+    "dataset_drift_share": 0.46511627906976744,
+    "drifted_columns_count": 20.0,
+    "total_columns_checked": 43,
+    "per_column_drift": [
+      {
+        "column": "srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.719232442687982
+      },
+      {
+        "column": "dst_host_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4425151166812176
+      },
+      {
+        "column": "dst_host_srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4210960415158302
+      },
+      {
+        "column": "dst_host_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3624888939222281
+      },
+      {
+        "column": "rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.34578916113616187
+      },
+      {
+        "column": "srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33099453521292016
+      },
+      {
+        "column": "dst_host_srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3096754818569172
+      },
+      {
+        "column": "count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.2989003533196814
+      },
+      {
+        "column": "dst_host_srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.25262880472040816
+      },
+      {
+        "column": "attack_probability",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.25209748316976394
+      },
+      {
+        "column": "service",
+        "method": "Jensen-Shannon distance",
+        "score": 0.22708542781596164
+      },
+      {
+        "column": "dst_host_same_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.21425891279491296
+      },
+      {
+        "column": "same_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.2136863029223628
+      },
+      {
+        "column": "flag",
+        "method": "Jensen-Shannon distance",
+        "score": 0.2085579356304337
+      },
+      {
+        "column": "diff_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.1951542656040674
+      },
+      {
+        "column": "serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.1615338233451186
+      },
+      {
+        "column": "srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.15224260817366359
+      },
+      {
+        "column": "dst_host_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.12016136300914136
+      },
+      {
+        "column": "duration",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.11758649129087435
+      },
+      {
+        "column": "dst_host_srv_diff_host_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.10418598610362666
+      },
+      {
+        "column": "hot",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.08488158591098117
+      },
+      {
+        "column": "dst_host_diff_srv_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.0848812316672398
+      },
+      {
+        "column": "protocol_type",
+        "method": "Jensen-Shannon distance",
+        "score": 0.08383707261336876
+      },
+      {
+        "column": "src_bytes",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.0795222083942596
+      },
+      {
+        "column": "num_failed_logins",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0773292459433854
+      },
+      {
+        "column": "prediction",
+        "method": "Jensen-Shannon distance",
+        "score": 0.07517029821749255
+      },
+      {
+        "column": "dst_host_same_src_port_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.0597625904885001
+      },
+      {
+        "column": "is_guest_login",
+        "method": "Jensen-Shannon distance",
+        "score": 0.05790951840990948
+      },
+      {
+        "column": "logged_in",
+        "method": "Jensen-Shannon distance",
+        "score": 0.04559118620548172
+      },
+      {
+        "column": "wrong_fragment",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0406097824162472
+      },
+      {
+        "column": "dst_bytes",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.029961454924687905
+      },
+      {
+        "column": "num_compromised",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.02580184876204276
+      },
+      {
+        "column": "num_root",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.025101035560789596
+      },
+      {
+        "column": "srv_diff_host_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.024509337755342156
+      },
+      {
+        "column": "num_access_files",
+        "method": "Jensen-Shannon distance",
+        "score": 0.020504341101223855
+      },
+      {
+        "column": "num_file_creations",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.01981922327560368
+      },
+      {
+        "column": "su_attempted",
+        "method": "Jensen-Shannon distance",
+        "score": 0.018619845671121953
+      },
+      {
+        "column": "urgent",
+        "method": "Jensen-Shannon distance",
+        "score": 0.016653495255919075
+      },
+      {
+        "column": "is_host_login",
+        "method": "Jensen-Shannon distance",
+        "score": 0.016653495255917406
+      },
+      {
+        "column": "num_shells",
+        "method": "Jensen-Shannon distance",
+        "score": 0.009819236733757118
+      },
+      {
+        "column": "root_shell",
+        "method": "Jensen-Shannon distance",
+        "score": 0.007760452374582249
+      },
+      {
+        "column": "land",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0
+      },
+      {
+        "column": "num_outbound_cmds",
+        "method": "Jensen-Shannon distance",
+        "score": 0.0
+      }
+    ],
+    "top_drifted_columns": [
+      {
+        "column": "srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.719232442687982
+      },
+      {
+        "column": "dst_host_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4425151166812176
+      },
+      {
+        "column": "dst_host_srv_serror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.4210960415158302
+      },
+      {
+        "column": "dst_host_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3624888939222281
+      },
+      {
+        "column": "rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.34578916113616187
+      },
+      {
+        "column": "srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.33099453521292016
+      },
+      {
+        "column": "dst_host_srv_rerror_rate",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.3096754818569172
+      },
+      {
+        "column": "count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.2989003533196814
+      },
+      {
+        "column": "dst_host_srv_count",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.25262880472040816
+      },
+      {
+        "column": "attack_probability",
+        "method": "Wasserstein distance (normed)",
+        "score": 0.25209748316976394
+      }
+    ],
+    "current_size": 5000,
+    "predicted_attack_rate": 0.3668
+  },
+  "reference_predicted_attack_rate": 0.4716
+}
